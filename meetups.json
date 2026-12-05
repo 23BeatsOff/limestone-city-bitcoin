@@ -1,0 +1,25 @@
+{
+ "updated": "2026-12-05T20:30:59+00:00",
+ "events": [
+  {
+   "source": "the-bitcoin-bay",
+   "group": "The Bitcoin Bay",
+   "title": "Self Custody Basics",
+   "start": "2026-12-07T18:00:00-05:00",
+   "end": "2026-12-07T21:00:00-05:00",
+   "url": "https://www.meetup.com/the-bitcoin-bay/events/317679201/",
+   "where": "600 Bay St., 600 Bay St., Toronto, ON M5G 0B4, Canada, Toronto",
+   "about": "​Is your Bitcoin still sitting on an exchange? Do you have a secure offline wallet? Bitcoin can be one of the most secure assets you own, but only AFTER you take the right steps.\n\n​Join us to learn the basics of self custody from experienced Bitcoiners: Setting up an airgapped offline wallet, avoiding common mistakes that lead to lost funds, and why many of the largest, most sophisticated holders use multisig (and why you should consider it too)."
+  },
+  {
+   "source": "victoriabitcoin",
+   "group": "Victoria Bitcoin",
+   "title": "Bitcoin & Coffee",
+   "start": "2026-12-15T12:00:00-07:00",
+   "end": "2026-12-15T14:00:00-07:00",
+   "url": "https://www.meetup.com/victoriabitcoin/events/317185921/",
+   "where": "Whole Foods Market, 3587 Blanchard Street, Victoria",
+   "about": "Casual Bitcoin & Coffee meetup at the Whole Foods coffee shop at Uptown.\n\nCome grab a coffee and chat about Bitcoin with other local bitcoiners. Topics usually range from macro and markets to mining, self-custody, privacy, wallets, security, Bitcoin tech, and whatever else people are interested in that day.\n\nBeginners and longtime bitcoiners are both welcome. No technical knowledge required — if you’re curious about Bitcoin, come say hi.\n\nPlease note this is a Bitcoin-focused meetup, not a space for promoting altcoins, memecoins, NFTs, or other “crypto” projects.\n\nFree and open to…"
+  }
+ ]
+}
